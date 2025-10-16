@@ -1,4 +1,4 @@
-# 🚴 Tomen Bike Share: Revenue Optimization Analysis
+# 🚴 Toman Bike Share: Revenue Optimization Analysis
 
 ## 🎯 Project Goal & Key Performance Indicator (KPI)
 
@@ -29,13 +29,13 @@ This project analyzes Tomen Bike Share's usage data to identify untapped revenue
 This repository is organized to follow a standard data analysis workflow:
 
 ```
-Tomen-Bike-Data-main/
+Toman-Bike-Data-main/
 ├── data/
 │   └── data.csv          # Raw data file used for analysis.
 ├── sql/
 │   └── create_tables.sql # SQL script for database schema and data loading.
 ├── reports/
-│   └── TomenBikeShare_Report.pbix  # The Power BI report file.
+│   └── TomanBikeShare_Report.pbix  # The Power BI report file.
 └── README.md             # This document.
 ```
 
